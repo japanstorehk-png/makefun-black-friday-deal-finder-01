@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LastLook Deals</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <h1>LastLook Deals</h1>
+  </header>
+  <main>
+    <div>
+      <input type="text" id="q" placeholder="Search deals">
+      <select id="category">
+        <option value="all">All Categories</option>
+      </select>
+      <select id="store">
+        <option value="all">All Stores</option>
+      </select>
+      <select id="discount">
+        <option value="any">Any Discount</option>
+        <option value="25+">25%+</option>
+        <option value="40+">40%+</option>
+        <option value="50+">50%+</option>
+      </select>
+    </div>
+    <div id="list">
+      <!-- Deals will appear here -->
+    </div>
+    <div id="status">
+      <!-- Status and count will appear here -->
+    </div>
+  </main>
+  <script type="module" src="/main.js"></script>
+</body>
+</html>
